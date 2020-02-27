@@ -25,3 +25,8 @@ Clone RT examples:
 cd ~/matlab/projects
 git clone git://github.com/ppisa/rpi-rt-control.git
 ```
+
+Connect to target over serial port
+```
+tio -b 115200 /dev/ttyUSB0
+```
