@@ -48,7 +48,15 @@ ssh root@192.168.202.xx
 ```
 /opt/zynq/upbit/upbit /opt/zynq/upbit/bitstream-update.dtbo /opt/zynq/upbit/systems/system-2x-dc.bit.bin
 ```
-
+```
+rdwrmem -b 4 -s 0x43c20000 -l 4 -F 0x40
+rdwrmem -b 4 -s 0x43c20000 -l 4 -m
+rdwrmem -b 4 -s 0x43c20008 -l 4 -F 5000
+rdwrmem -b 4 -s 0x43c20008 -l 4 -m
+rdwrmem -b 4 -s 0x43c2000c -l 4 -F 0x40000100
+rdwrmem -b 4 -s 0x43c2000c -l 4 -F 0x80000100
+rdwrmem -b 4 -s 0x43c2000c -l 4 -m
+````
 ## 3-Phase PMSM Driver Example (zynq_pmsm_motor_control.slx)
 
 This is equivalent to similar project for Raspberry Pi (rpi_pmsm_motor_control.slx)
