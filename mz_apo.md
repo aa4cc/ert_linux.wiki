@@ -43,9 +43,19 @@ Try SSH connection
 ```
 ssh root@192.168.202.xx
 ```
-Reconfigure FPGA device on target, for example to reconfigure for 3-phase motor driver use
+## DC Driver Example (zynq_dc_motor_control.slx)
 
 ```
-cd /opt/zynq/upbit/
-/upbit /opt/zynq/upbit/bitstream-update.dtbo /opt/zynq/upbit/systems/system-pmsm.bit.bin
+/opt/zynq/upbit/upbit /opt/zynq/upbit/bitstream-update.dtbo /opt/zynq/upbit/systems/system-pmsm.bit.bin
+```
+
+## 3-Phase PMSM Driver Example (zynq_pmsm_motor_control.slx)
+
+This is equivalent to similar project for Raspberry Pi (rpi_pmsm_motor_control.slx)
+which is described on page http://lintarget.sourceforge.net/rpi-pmsm-control/index.html
+
+Reconfigure system (Zynq FPGA Programmable Logic) for 3-phase motor driver
+
+```
+/opt/zynq/upbit/upbit /opt/zynq/upbit/bitstream-update.dtbo /opt/zynq/upbit/systems/system-pmsm.bit.bin
 ```
