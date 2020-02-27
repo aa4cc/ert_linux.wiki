@@ -46,7 +46,7 @@ ssh root@192.168.202.xx
 ## DC Driver Example (zynq_dc_motor_control.slx)
 
 ```
-/opt/zynq/upbit/upbit /opt/zynq/upbit/bitstream-update.dtbo /opt/zynq/upbit/systems/system-pmsm.bit.bin
+/opt/zynq/upbit/upbit /opt/zynq/upbit/bitstream-update.dtbo /opt/zynq/upbit/systems/system-2x-dc.bit.bin
 ```
 
 ## 3-Phase PMSM Driver Example (zynq_pmsm_motor_control.slx)
