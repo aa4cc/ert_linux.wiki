@@ -2,26 +2,26 @@
 
 Setup Matlab/Simulink for Xilinx Zynq platform:
 
-``
+```
 cd ~
 mkdir -p ~/matlab/toolbox
 mkdir -p ~/matlab/projects
 cd ~/matlab/toolbox
 git clone git://github.com/aa4cc/ert_linux.git
-``
+```
 
 Create file `~/matlab/startup.m`:
 
-``
+```
 function startup(AddRem)
 disp 'Executiong local setup stript ~/matlab/startup.m'
 restoredefaultpath
 [matlab_startup_dir, matlab_startup_filename, matlab_startup_dir_ext] = fileparts(mfilename('fullpath'));
 addpath(fullfile(matlab_startup_dir, 'toolbox/ert_linux/ert_linux'));
-``
+```
 Clone RT examples:
 
-``
+```
 cd ~/matlab/projects
 git clone git://github.com/ppisa/rpi-rt-control.git
-``
+```
