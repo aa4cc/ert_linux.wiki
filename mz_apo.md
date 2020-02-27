@@ -30,3 +30,22 @@ Connect to target over serial port
 ```
 tio -b 115200 /dev/ttyUSB0
 ```
+Find device IP address.
+
+Add SSH private key for MZ_APO board
+
+```
+ssh-add  /opt/zynq/ssh-connect/mzapo-root-key
+```
+
+Try SSH connection
+
+```
+ssh root@192.168.202.xx
+```
+Reconfigure FPGA device on target, for example to reconfigure for 3-phase motor driver use
+
+```
+cd /opt/zynq/upbit/
+/upbit /opt/zynq/upbit/bitstream-update.dtbo /opt/zynq/upbit/systems/system-pmsm.bit.bin
+```
