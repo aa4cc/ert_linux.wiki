@@ -56,6 +56,7 @@ rdwrmem -b 4 -s 0x43c20008 -l 4 -m
 rdwrmem -b 4 -s 0x43c2000c -l 4 -F 0x40000100
 rdwrmem -b 4 -s 0x43c2000c -l 4 -F 0x80000100
 rdwrmem -b 4 -s 0x43c2000c -l 4 -m
+rdwrmem -b 4 -s 0x43c20010 -l 4 -m
 ````
 ## 3-Phase PMSM Driver Example (zynq_pmsm_motor_control.slx)
 
